@@ -64,7 +64,7 @@ public class AccountController {
 
      */
 
-    @PutMapping("/{accountNumber}/detect")
+    @PutMapping("/{accountNumber}/detuct")
     public ResponseEntity<String> detectBalance(@PathVariable String accountNumber, @RequestParam BigDecimal amount){
         accountService.detectBalance(accountNumber,amount);
         return ResponseEntity.ok("Balance deducted Successfully");
